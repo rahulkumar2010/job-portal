@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Edit Job</h2>
+
+<form method="POST">
+  Title:<br>
+  <input type="text" name="title" value="{{ job[1] }}"><br><br>
+
+  Company:<br>
+  <input type="text" name="company" value="{{ job[2] }}"><br><br>
+
+  <button type="submit">Update Job</button>
+</form>
+
+<a href="/dashboard">Back</a>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Job List</h2>
+
+<a href="/add_job">Add Job</a> |
+<a href="/logout">Logout</a>
+
+<ul>
+  {% for job in jobs %}
+    <li>
+      {{ job[1] }} - {{ job[2] }}
+      <a href="/edit/{{ job[0] }}">Edit</a>
+
+     <a href="/delete/{{ job[0] }}" onclick="return confirm('Delete karna hai?')">
+    Delete
+</a>
+
+    </li>
+  {% endfor %}
+</ul>
+
+
+</body>
+</html>

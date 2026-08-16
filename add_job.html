@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Add Job</h2>
+
+<form method="post">
+    <input name="title" placeholder="Job Title" required>
+    <input name="company" placeholder="Company" required>
+    <input name="location" placeholder="Location" required>
+    <button type="submit">Add Job</button>
+</form>
+
+</body>
+</html>
